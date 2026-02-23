@@ -1,0 +1,8 @@
+<svg width="900" height="900" viewBox="0 0 900 900" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="900" fill="#FFF5F4"/>
+  <rect x="170" y="120" width="560" height="660" rx="22" fill="#fff"/>
+  <rect x="220" y="180" width="460" height="130" rx="26" fill="#F6D8DE"/>
+  <rect x="220" y="340" width="460" height="130" rx="26" fill="#F2E0F6"/>
+  <rect x="220" y="500" width="460" height="130" rx="26" fill="#DEE8F7"/>
+  <text x="190" y="90" font-family="Arial, sans-serif" font-size="42" fill="#5A3F47">Pastel Frame</text>
+</svg>

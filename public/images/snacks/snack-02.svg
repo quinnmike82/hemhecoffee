@@ -1,0 +1,8 @@
+<svg width="900" height="900" viewBox="0 0 900 900" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="900" fill="#FFF6EE"/>
+  <circle cx="450" cy="470" r="210" fill="#F1C16A"/>
+  <circle cx="390" cy="430" r="60" fill="#F7D887"/>
+  <circle cx="520" cy="500" r="70" fill="#F7D887"/>
+  <circle cx="470" cy="390" r="55" fill="#F7D887"/>
+  <text x="165" y="190" font-family="Arial, sans-serif" font-size="54" fill="#5A4233">Cheese Potato</text>
+</svg>

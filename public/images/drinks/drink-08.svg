@@ -1,0 +1,6 @@
+<svg width="900" height="900" viewBox="0 0 900 900" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="900" fill="#FFF6EC"/>
+  <rect x="320" y="190" width="260" height="500" rx="120" fill="#E5B17D"/>
+  <circle cx="450" cy="325" r="58" fill="#FFD9A8"/>
+  <text x="180" y="130" font-family="Arial, sans-serif" font-size="50" fill="#5E4334">Peach Oolong</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg width="900" height="900" viewBox="0 0 900 900" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="900" fill="#F0F7F2"/>
+  <rect x="320" y="190" width="260" height="500" rx="120" fill="#9BC9B4"/>
+  <rect x="390" y="240" width="20" height="360" rx="8" fill="#E9FFF1"/>
+  <rect x="430" y="240" width="20" height="360" rx="8" fill="#E9FFF1"/>
+  <text x="205" y="130" font-family="Arial, sans-serif" font-size="50" fill="#3E5148">Mint Cooler</text>
+</svg>

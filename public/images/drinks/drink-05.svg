@@ -1,0 +1,6 @@
+<svg width="900" height="900" viewBox="0 0 900 900" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="900" fill="#F4F8EE"/>
+  <rect x="320" y="190" width="260" height="500" rx="120" fill="#A7C281"/>
+  <circle cx="450" cy="330" r="55" fill="#FFD57D"/>
+  <text x="200" y="130" font-family="Arial, sans-serif" font-size="52" fill="#4A4036">Nhai Cam Tea</text>
+</svg>

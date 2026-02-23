@@ -1,0 +1,8 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" fill="#F8F4ED"/>
+  <rect x="110" y="150" width="980" height="620" rx="40" fill="#E1EDD8"/>
+  <rect x="210" y="250" width="430" height="420" rx="24" fill="#FFF8EE"/>
+  <rect x="700" y="250" width="290" height="420" rx="24" fill="#D9C6AA"/>
+  <circle cx="835" cy="460" r="80" fill="#6F7D53"/>
+  <text x="170" y="105" font-family="Arial, sans-serif" font-size="56" fill="#4B4338">Photobooth Corner</text>
+</svg>

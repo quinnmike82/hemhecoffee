@@ -1,0 +1,8 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" fill="#F6F0E7"/>
+  <rect x="300" y="170" width="600" height="580" rx="26" fill="#E5D7C3"/>
+  <rect x="440" y="340" width="320" height="300" rx="14" fill="#BD845E"/>
+  <rect x="490" y="260" width="220" height="60" rx="12" fill="#6C7B52"/>
+  <text x="522" y="301" font-family="Arial, sans-serif" font-size="32" fill="#ffffff">HEM HE</text>
+  <text x="350" y="120" font-family="Arial, sans-serif" font-size="56" fill="#4A4035">Cafe Entry</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg width="900" height="900" viewBox="0 0 900 900" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="900" fill="#F7F0E5"/>
+  <rect x="315" y="190" width="270" height="500" rx="120" fill="#CDA57B"/>
+  <rect x="335" y="255" width="230" height="330" rx="95" fill="#F5E5D3"/>
+  <text x="300" y="130" font-family="Arial, sans-serif" font-size="52" fill="#4A4036">Latte</text>
+</svg>

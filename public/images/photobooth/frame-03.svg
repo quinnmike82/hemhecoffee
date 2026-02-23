@@ -1,0 +1,8 @@
+<svg width="900" height="900" viewBox="0 0 900 900" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="900" fill="#F9F4E8"/>
+  <rect x="170" y="120" width="560" height="660" rx="22" fill="#fff"/>
+  <rect x="220" y="180" width="460" height="130" rx="14" fill="#D94E44"/>
+  <rect x="220" y="340" width="460" height="130" rx="14" fill="#F2B84A"/>
+  <rect x="220" y="500" width="460" height="130" rx="14" fill="#6A8B4B"/>
+  <text x="180" y="90" font-family="Arial, sans-serif" font-size="42" fill="#514332">Seasonal</text>
+</svg>

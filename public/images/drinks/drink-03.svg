@@ -1,0 +1,6 @@
+<svg width="900" height="900" viewBox="0 0 900 900" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="900" fill="#F7F0E8"/>
+  <rect x="320" y="190" width="260" height="500" rx="120" fill="#D2B28F"/>
+  <rect x="338" y="255" width="224" height="300" rx="90" fill="#F6F0E8"/>
+  <text x="248" y="130" font-family="Arial, sans-serif" font-size="52" fill="#4A4036">Bac Xiu</text>
+</svg>
